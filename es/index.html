@@ -362,7 +362,7 @@ privacidad de Quickspan Calendar</h1>
 <p>Esta es una traducción de la <a href="../en/">versión en inglés</a>,
 que es la que prevalece si hay alguna diferencia.</p>
 </blockquote>
-<p><strong>Última actualización:</strong> 2026-11-18</p>
+<p><strong>Última actualización:</strong> 2026-11-29</p>
 <p>Quickspan Calendar («la app») es una app de calendario para móviles,
 tablets y plegables Android. Esta política explica qué hace la app con
 tu información. También cubre Quickspan para escritorio, la app de
@@ -809,14 +809,15 @@ Para funcionar sin conexión, guarda en tu ordenador, en la carpeta de la
 app, una copia de los eventos de esos calendarios, los nombres y colores
 de los calendarios, el correo de tu cuenta (con CalDAV, el nombre de
 usuario y la dirección del servidor) y los cambios pendientes de enviar.
-Los tokens de inicio de sesión y las contraseñas los protege Windows
-solo para tu usuario de Windows (DPAPI); nunca se guardan en un archivo
-sin proteger. Nada de esto nos llega a nosotros ni a nadie más que al
-proveedor que conectaste, que lo trata con su propia política de
-privacidad. Al cerrar la sesión de una cuenta de Google o Microsoft, o
-al quitar una cuenta CalDAV, en la app se borran su copia, su token o
-contraseña y sus cambios aún no enviados. Eso no retira el acceso de la
-app en el proveedor: hazlo en tu cuenta de Google
+Los tokens de inicio de sesión y las contraseñas que guarda la app los
+protege Windows solo para tu usuario de Windows (DPAPI); nunca se
+guardan en un archivo sin proteger. Nada de esto nos llega a nosotros ni
+a nadie más que al proveedor que conectaste, que lo trata con su propia
+política de privacidad. Al cerrar la sesión de una cuenta de Google o
+Microsoft, o al quitar una cuenta CalDAV, en la app se borran su copia,
+su token o contraseña y sus cambios aún no enviados (los eventos nuevos
+entre ellos se guardan en el calendario propio de Quickspan). Eso no
+retira el acceso de la app en el proveedor: hazlo en tu cuenta de Google
 (myaccount.google.com/connections) o de Microsoft
 (account.microsoft.com, las apps que pueden acceder a tus datos; para
 una cuenta profesional o educativa, myapps.microsoft.com o tu
@@ -840,6 +841,50 @@ requisitos de uso limitado. Puedes desconectarla cuando quieras con
 Cerrar sesión en las cuentas de calendario de Quickspan, y retirar el
 acceso de la app en tu cuenta de Google
 (myaccount.google.com/connections).</p>
+<p><strong>Cómo se protegen los datos de usuario de Google.</strong>
+Estas medidas protegen tus datos de usuario de Google, incluidos los
+datos de calendario, que son sensibles:</p>
+<ul>
+<li><em>Sin servidor intermedio.</em> Con una cuenta de Google, inicias
+sesión en accounts.google.com en tu navegador, y la app solo se conecta
+a oauth2.googleapis.com y www.googleapis.com de Google, siempre por
+HTTPS (TLS). Tus datos de calendario nunca pasan por un servidor nuestro
+ni llegan a él, así que no guardamos ninguna copia que se pueda leer,
+filtrar o robar.</li>
+<li><em>Inicio de sesión.</em> Inicias sesión en la propia página de
+Google, en tu navegador, así que la app nunca ve tu contraseña de
+Google. El inicio de sesión usa OAuth 2.0 con PKCE y una dirección local
+de un solo uso en tu propio ordenador, para que otra app no pueda
+quedarse con la respuesta.</li>
+<li><em>Tokens de inicio de sesión.</em> El token de actualización se
+cifra con la protección de datos de Windows (DPAPI), así que solo tu
+usuario de Windows en ese ordenador puede descifrarlo; nunca se escribe
+en un archivo sin proteger. El token de acceso, de corta duración, se
+guarda solo en memoria mientras la app está abierta.</li>
+<li><em>Datos en tu ordenador.</em> La copia de tus eventos que la app
+guarda para funcionar sin conexión está solo en la carpeta de la app
+dentro de tu perfil de usuario de Windows. Allí los permisos de archivos
+de Windows la protegen de los demás usuarios del ordenador. Para más
+protección, activa el cifrado de dispositivo de Windows o
+BitLocker.</li>
+<li><em>Acceso mínimo.</em> La app pide solo los dos permisos de
+calendario de arriba. No tiene acceso a tu Gmail, tus contactos, tus
+archivos ni a ningún otro dato de Google.</li>
+<li><em>Nadie los ve.</em> Nadie en Quickspan puede ver tus datos de
+usuario de Google, porque la app solo los envía a Google.</li>
+<li><em>Conservarlos y borrarlos.</em> La app guarda estos datos solo
+mientras la cuenta de Google está conectada. Al cerrar la sesión de la
+cuenta de Google en las cuentas de calendario de Quickspan se borran la
+copia de los eventos de esa cuenta, sus tokens y sus cambios aún no
+enviados (los eventos nuevos entre ellos se guardan en el calendario
+propio de Quickspan). Si desinstalas la app sin cerrar la sesión, borra
+la carpeta de la app (ver «Tus propios eventos» arriba) para
+eliminarlos. También puedes retirar el acceso de la app en tu cuenta de
+Google (myaccount.google.com/connections), y los tokens dejan de
+funcionar.</li>
+<li><em>Avisar de un problema.</em> Si crees que has encontrado un
+problema de seguridad en la app, escribe a support@quickspan.app.</li>
+</ul>
 <p><strong>Recordatorios.</strong> Los recordatorios se programan en tu
 ordenador y se muestran como notificaciones de Windows. La app se inicia
 con Windows, oculta en la bandeja, para que los recordatorios lleguen
