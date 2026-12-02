@@ -404,7 +404,7 @@ bdi { unicode-bidi: isolate; }
 <section class="dk">
   <div class="wrap">
     <div>
-      <p class="kicker">जल्द ही Microsoft Store पर</p>
+      <p class="kicker">अब Microsoft Store पर</p>
       <h1>निजी कैलेंडर जिसमें आप बस <span class="hl">टाइप करते हैं,</span> अब आपके PC पर।</h1>
       <p class="lede">अपनी योजनाएँ वैसे ही लिखें जैसे आप बोलते हैं और वे आपके कैलेंडर में आ जाती हैं, आपके कंप्यूटर पर ही समझी जाती हैं। आपके Google, Outlook और iCloud कैलेंडर सिंक हो जाते हैं।</p>
       <ul role="list">
@@ -413,7 +413,7 @@ bdi { unicode-bidi: isolate; }
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Google Calendar, Microsoft 365, Outlook.com, iCloud और CalDAV कैलेंडर एक ही हफ़्ते में। ऑफ़लाइन भी चलता है।</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>न खाता, न विज्ञापन, न ट्रैकिंग। आपके अपने इवेंट आपके PC पर एक सादी .ics फ़ाइल हैं।</span></li>
       </ul>
-      <div class="actions"><span class="btn btn-soon">जल्द ही Microsoft Store पर</span><a class="btn btn--ghost" href="#buy">देखें Pro क्या जोड़ता है</a></div>
+      <div class="actions"><a class="btn btn--coral" href="https://apps.microsoft.com/detail/9P9TBB4G6XTM">Microsoft Store से पाएँ</a><a class="btn btn--ghost" href="#buy">देखें Pro क्या जोड़ता है</a></div>
       <p class="sys">मुफ़्त। Windows 10 (संस्करण 1903) या बाद का, 64-बिट। Mac बाद में।</p>
     </div>
     <div class="shot"><img src="../../img/desktop-week.webp" width="1600" height="900" alt="Windows पर Quickspan की विंडो: क्विक ऐड बार और उसके प्रीव्यू चिप्स के साथ एक हफ़्ता"></div>
@@ -451,7 +451,7 @@ bdi { unicode-bidi: isolate; }
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" style="fill:none;stroke:var(--coral);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/></svg><span>रिमाइंडर, ट्रे और लॉगिन पर लॉन्च</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" style="fill:none;stroke:var(--coral);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/></svg><span>किसी भी ऐप से क्विक ऐड, आज़माने के लिए पाँच बार</span></li>
         </ul>
-        <span class="btn btn--sm btn-soon">जल्द ही Microsoft Store पर</span>
+        <a class="btn btn--sm btn--coral" href="https://apps.microsoft.com/detail/9P9TBB4G6XTM">Microsoft Store से पाएँ</a>
       </div>
       <div class="card plan plan--pro">
         <div class="plan-head"><h3>Quickspan Pro</h3><span class="price">€4.99<small>एक बार</small></span></div>
@@ -460,7 +460,7 @@ bdi { unicode-bidi: isolate; }
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" style="fill:none;stroke:var(--coral);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/></svg><span>.ics इम्पोर्ट</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" style="fill:none;stroke:var(--coral);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/></svg><span>हर वह फ़ीचर जो बाद में Pro में आएगा</span></li>
         </ul>
-        <span class="btn btn-soon">Pro रिलीज़ के साथ बिक्री पर आएगा</span>
+        <button type="button" id="buy-pro" class="btn btn--coral">Pro ख़रीदें</button>
         <p class="sys">एक बार भुगतान करें; भुगतान के तुरंत बाद आपकी लाइसेंस कुंजी इसी पेज पर दिखती है। उसे ऐप में पेस्ट करें और Quickspan वाले हर PC पर Pro खुल जाता है।</p>
         <div id="licence" hidden data-late="आपका भुगतान हो गया, पर कुंजी अभी तैयार नहीं है। एक मिनट में यह पेज फिर से लोड करें: इसका पता कुंजी वापस ले आता है।" data-copied="कॉपी हो गई"><p id="licence-state" class="sys" role="status" aria-live="polite">भुगतान मिल गया। आपकी लाइसेंस कुंजी लाई जा रही है…</p><div id="licence-key" hidden><h3 id="licence-title" tabindex="-1">आपकी लाइसेंस कुंजी</h3><code id="licence-text" style="display:block;word-break:break-all;user-select:all;padding:.6rem .75rem;margin:.5rem 0;border:1px solid currentColor;border-radius:8px;font-size:.8rem"></code><button type="button" id="licence-copy" class="btn btn--sm">कुंजी कॉपी करें</button><p class="sys">इसे Quickspan में पेस्ट करें और Pro खुल जाता है। एक कॉपी रख लें: कुंजी हर उस PC पर चलती है जहाँ आप Quickspan इस्तेमाल करते हैं, और इस पेज का पता इसे फिर दिखाता है।</p></div></div>
       </div>
