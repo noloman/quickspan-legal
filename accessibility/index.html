@@ -530,8 +530,8 @@ names and colours come from those accounts.</li>
 <h2 id="quickspan-for-desktop-windows">Quickspan for desktop
 (Windows)</h2>
 <p>This section says where the Windows app stands so that nobody has to
-guess. It was added on 18 November 2026, updated on 19 November, and
-describes version 1.0.3.</p>
+guess. It was added on 18 November 2026, updated on 19 November and 2
+December, and describes version 1.0.3.</p>
 <ul>
 <li><strong>Screen readers do not work yet.</strong> We tested the
 Windows app in a virtual machine with Windows UI Automation, which is
@@ -541,10 +541,14 @@ shows as one block with no items. The desktop toolkit we use only
 reaches Windows screen readers through Java Access Bridge, which version
 1.0.3 does not include. Java Access Bridge does not help Narrator, so
 Narrator will still not work after 1.0.4. We have not tested NVDA or
-JAWS. We plan to try adding Java Access Bridge in version 1.0.4 for NVDA
-and JAWS; if it does not work in the Store package, it moves to a later
-version. If you use a screen reader, please use the Android app for
-now.</li>
+JAWS. Version 1.0.4 is to add Java Access Bridge for NVDA and JAWS: in a
+first test of a test build of the Store package (2 December 2026), Java
+Access Bridge’s accessibility walker (jaccesswalker) saw the window’s
+buttons and the quick-entry field, but we have not yet tried NVDA or
+JAWS themselves. If Java Access Bridge is already turned on for your
+Windows account (for example with jabswitch, for another Java app),
+version 1.0.3 may not start at all; 1.0.4 is to fix this. If you use a
+screen reader, please use the Android app for now.</li>
 <li><strong>Keyboard.</strong> The app has keyboard shortcuts: F1 shows
 them, Ctrl+K moves to the quick-add bar, and Ctrl+Shift+Space opens a
 small quick-add panel over any app (five free uses, then Pro; it is off

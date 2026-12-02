@@ -917,58 +917,46 @@ sitio resulta útil (artículo 6.1.f del RGPD). Esta página de la política
 no carga la analítica. Si prefieres que no se cuente tu visita, bloquea
 <code>static.cloudflareinsights.com</code> en tu navegador o bloqueador
 de contenido; el sitio funciona igual sin ella.</p>
-<p><strong>Lista de espera de escritorio.</strong> La página
-quickspan.app/desktop te permite apuntarte a la lista de espera de
-Quickspan para escritorio enviándonos un correo. Esa página no carga
-analítica. Guardamos tu dirección y tu mensaje en nuestro buzón de
-soporte, alojado en el servicio de correo de nuestra dirección de
-soporte, y los usamos solo para escribirte sobre la beta y el
-lanzamiento de la versión de escritorio (por ejemplo, el precio de
-lanzamiento para la lista de espera). Cuando salga la app de escritorio,
-borramos la lista. Nuestra base legal es tu consentimiento (artículo
-6.1.a del RGPD), que das al enviar el correo y puedes retirar en
-cualquier momento respondiendo o escribiendo a support@quickspan.app;
-entonces borramos tu dirección. Nunca la compartimos ni la vendemos.</p>
-<p><strong>Comprar Pro en escritorio.</strong> Cuando Quickspan para
-escritorio Pro salga a la venta, se venderá a través de un comerciante
-registrado (Paddle.com o Stripe), que gestiona el pago, las facturas y
-los impuestos con su propia política de privacidad; nunca vemos los
-datos de tu tarjeta. El comerciante nos comunica tu nombre, correo,
-país, número de pedido e importe, para darte la clave de licencia,
-volver a dártela si la pierdes, gestionar reembolsos y guardar los
-registros que exige la ley fiscal (7 años en los Países Bajos). Nuestra
-base legal es el contrato que celebras al comprar (artículo 6.1.b del
-RGPD) y nuestras obligaciones legales (artículo 6.1.c). Cuando Pro esté
-a la venta, la página quickspan.app/desktop carga el script de pago de
-Paddle (desde cdn.paddle.com) al pulsar Comprar Pro, o cuando llegas
-desde un enlace de pago de Paddle; desde ese momento Paddle recibe lo
-que recibe cualquier web que visitas (tu dirección IP y tu navegador),
-con la política de privacidad de Paddle. Tu clave de licencia la crea
-nuestro pequeño servicio de firma en Cloudflare Workers. Paddle le envía
-tu ficha de cliente cuando escribes tu correo en el pago (correo, nombre
-e identificador de cliente de Paddle) y el pedido completado (número de
-pedido, artículos, importes y el resumen de la tarjeta que Paddle
-muestra en los recibos: tipo de tarjeta, últimos cuatro dígitos,
-caducidad y titular). El servicio guarda tu correo, el identificador de
-cliente, el número y la fecha del pedido y tu clave de licencia (que
-contiene tu correo), para que la página de compra pueda volver a
-mostrarte la clave; descarta el resto. Paddle envía la ficha de cliente
-en cuanto se escribe un correo en el pago, así que, si no llega a haber
-compra, el servicio borra ese correo a los 7 días; el pedido y la clave
-se borran a los 7 años, con los registros fiscales. Al completarse el
-pago, la página pide tu clave al servicio, enviando el número de pedido
-y el correo que escribiste en el pago, y muestra la clave; la página
-también guarda ese correo en el almacenamiento local de tu navegador,
-para que la dirección de la página recupere la clave más tarde. Quien
-tenga esa dirección puede ver la clave y el correo que contiene, así que
-guárdala con el mismo cuidado que la clave. Cloudflare puede guardar
-registros breves de las peticiones que recibe el servicio, incluida esa
-dirección. Nosotros no enviamos ningún correo: el recibo te lo envía
-Paddle. Cloudflare trata estos datos solo por encargo nuestro, para
-entregarte la clave; es una empresa de EE. UU., y las transferencias se
-basan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas
-contractuales tipo de la Comisión Europea. La clave se comprueba en tu
-ordenador, sin conexión; la app de escritorio nunca nos la envía.</p>
+<p><strong>Comprar Pro en escritorio.</strong> Quickspan para escritorio
+Pro se vende a través de un comerciante registrado (Paddle.com), que
+gestiona el pago, las facturas y los impuestos con su propia política de
+privacidad; nunca vemos los datos de tu tarjeta. El comerciante nos
+comunica tu nombre, correo, país, número de pedido e importe, para darte
+la clave de licencia, volver a dártela si la pierdes, gestionar
+reembolsos y guardar los registros que exige la ley fiscal (7 años en
+los Países Bajos). Nuestra base legal es el contrato que celebras al
+comprar (artículo 6.1.b del RGPD) y nuestras obligaciones legales
+(artículo 6.1.c). La página quickspan.app/desktop carga el script de
+pago de Paddle (desde cdn.paddle.com) al pulsar Comprar Pro, o cuando
+llegas desde un enlace de pago de Paddle; desde ese momento Paddle
+recibe lo que recibe cualquier web que visitas (tu dirección IP y tu
+navegador), con la política de privacidad de Paddle. Tu clave de
+licencia la crea nuestro pequeño servicio de firma en Cloudflare
+Workers. Paddle le envía tu ficha de cliente cuando escribes tu correo
+en el pago (correo, nombre e identificador de cliente de Paddle) y el
+pedido completado (número de pedido, artículos, importes y el resumen de
+la tarjeta que Paddle muestra en los recibos: tipo de tarjeta, últimos
+cuatro dígitos, caducidad y titular). El servicio guarda tu correo, el
+identificador de cliente, el número y la fecha del pedido y tu clave de
+licencia (que contiene tu correo), para que la página de compra pueda
+volver a mostrarte la clave; descarta el resto. Paddle envía la ficha de
+cliente en cuanto se escribe un correo en el pago, así que, si no llega
+a haber compra, el servicio borra ese correo a los 7 días; el pedido y
+la clave se borran a los 7 años, con los registros fiscales. Al
+completarse el pago, la página pide tu clave al servicio, enviando el
+número de pedido y el correo que escribiste en el pago, y muestra la
+clave; la página también guarda ese correo en el almacenamiento local de
+tu navegador, para que la dirección de la página recupere la clave más
+tarde. Quien tenga esa dirección puede ver la clave y el correo que
+contiene, así que guárdala con el mismo cuidado que la clave. Cloudflare
+puede guardar registros breves de las peticiones que recibe el servicio,
+incluida esa dirección. Nosotros no enviamos ningún correo: el recibo te
+lo envía Paddle. Cloudflare trata estos datos solo por encargo nuestro,
+para entregarte la clave; es una empresa de EE. UU., y las
+transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. o
+en las cláusulas contractuales tipo de la Comisión Europea. La clave se
+comprueba en tu ordenador, sin conexión; la app de escritorio nunca nos
+la envía.</p>
 <h2 id="cambios-en-esta-política">Cambios en esta política</h2>
 <p>Si algún día la app cambia lo que hace con la información (por
 ejemplo, si añade otra función que usa internet), esta política se

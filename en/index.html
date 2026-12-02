@@ -867,54 +867,43 @@ useful (Article 6(1)(f) GDPR). This policy page does not load the
 analytics. If you would rather not be counted, block
 <code>static.cloudflareinsights.com</code> in your browser or content
 blocker; the site works the same without it.</p>
-<p><strong>Desktop waitlist.</strong> The page quickspan.app/desktop
-lets you join the waitlist for Quickspan for desktop by sending us an
-email. That page loads no analytics. We keep your email address and
-message in our support mailbox, hosted by the email service behind our
-support address, and use them only to write to you about the desktop
-beta and release (for example the waitlist launch price). When the
-desktop app is released we delete the list. Our legal basis is your
-consent (Article 6(1)(a) GDPR), which you give by sending the email and
-can withdraw at any time by replying or writing to
-support@quickspan.app; we then delete your address. We never share or
-sell it.</p>
-<p><strong>Buying Pro on desktop.</strong> When Quickspan for desktop
-Pro goes on sale, it is sold through a merchant of record (Paddle.com or
-Stripe), which handles the checkout, payment, invoices and tax under its
-own privacy policy; we never see your card details. The merchant shares
-with us your name, email address, country, order number and amount, so
-that we can give you your licence key, reissue it if you lose it, handle
-refunds and keep the records tax law requires (7 years in the
-Netherlands). Our legal basis is the contract you enter by buying
-(Article 6(1)(b) GDPR) and our legal obligations (Article 6(1)(c)). Once
-Pro is on sale, the page quickspan.app/desktop loads Paddle’s checkout
-script (from cdn.paddle.com) when you press Buy Pro, or when a Paddle
-payment link brings you there; from then on Paddle receives what any
-website you visit receives (your IP address and browser), under Paddle’s
-privacy policy. Your licence key is made by our small signing service on
-Cloudflare Workers. Paddle sends it your customer record when you enter
-your email address in the checkout (email address, name and Paddle’s
-customer id), and the completed order (order number, items, amounts, and
-the payment card summary Paddle shows on receipts: card type, last four
-digits, expiry and cardholder name). The service keeps your email
-address, the customer id, the order number and date, and your licence
-key (which contains your email address), so that the purchase page can
-show your key again; it discards the rest. Paddle sends the customer
-record as soon as an email address is entered in the checkout, so if no
-purchase follows, the service deletes that address after 7 days; the
-order and the key are deleted after 7 years, with the tax records. When
-the checkout completes, the page asks the service for your key, sending
-the order number and the email address you typed in the checkout, and
-shows the key; the page also keeps that email address in your browser’s
-local storage, so that the page’s address brings the key back later.
-Anyone with that address can see the key and the email address in it, so
-keep it as private as the key. Cloudflare may keep short-lived logs of
-the requests the service receives, including that address. We send no
-email ourselves: Paddle sends your receipt. Cloudflare processes this
-only for us, to deliver your key; it is a US company, and transfers rely
-on the EU-US Data Privacy Framework or the European Commission’s
-standard contractual clauses. The licence key is checked on your
-computer, offline; the desktop app never sends it to us.</p>
+<p><strong>Buying Pro on desktop.</strong> Quickspan for desktop Pro is
+sold through a merchant of record (Paddle.com), which handles the
+checkout, payment, invoices and tax under its own privacy policy; we
+never see your card details. The merchant shares with us your name,
+email address, country, order number and amount, so that we can give you
+your licence key, reissue it if you lose it, handle refunds and keep the
+records tax law requires (7 years in the Netherlands). Our legal basis
+is the contract you enter by buying (Article 6(1)(b) GDPR) and our legal
+obligations (Article 6(1)(c)). The page quickspan.app/desktop loads
+Paddle’s checkout script (from cdn.paddle.com) when you press Buy Pro,
+or when a Paddle payment link brings you there; from then on Paddle
+receives what any website you visit receives (your IP address and
+browser), under Paddle’s privacy policy. Your licence key is made by our
+small signing service on Cloudflare Workers. Paddle sends it your
+customer record when you enter your email address in the checkout (email
+address, name and Paddle’s customer id), and the completed order (order
+number, items, amounts, and the payment card summary Paddle shows on
+receipts: card type, last four digits, expiry and cardholder name). The
+service keeps your email address, the customer id, the order number and
+date, and your licence key (which contains your email address), so that
+the purchase page can show your key again; it discards the rest. Paddle
+sends the customer record as soon as an email address is entered in the
+checkout, so if no purchase follows, the service deletes that address
+after 7 days; the order and the key are deleted after 7 years, with the
+tax records. When the checkout completes, the page asks the service for
+your key, sending the order number and the email address you typed in
+the checkout, and shows the key; the page also keeps that email address
+in your browser’s local storage, so that the page’s address brings the
+key back later. Anyone with that address can see the key and the email
+address in it, so keep it as private as the key. Cloudflare may keep
+short-lived logs of the requests the service receives, including that
+address. We send no email ourselves: Paddle sends your receipt.
+Cloudflare processes this only for us, to deliver your key; it is a US
+company, and transfers rely on the EU-US Data Privacy Framework or the
+European Commission’s standard contractual clauses. The licence key is
+checked on your computer, offline; the desktop app never sends it to
+us.</p>
 <h2 id="changes-to-this-policy">Changes to this policy</h2>
 <p>If the app ever changes what it does with information (for example,
 adds another feature that uses the internet), this policy will be
