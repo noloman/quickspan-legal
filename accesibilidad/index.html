@@ -547,33 +547,59 @@ y colores vienen de esas cuentas.</li>
 (Windows)</h2>
 <p>Esta sección cuenta cómo está la app de Windows, para que nadie tenga
 que adivinarlo. Se añadió el 18 de noviembre de 2026, se actualizó el 19
-de noviembre y el 2 de diciembre, y describe la versión 1.0.3.</p>
+de noviembre y el 2 y el 3 de diciembre, y describe la versión
+1.0.4.</p>
 <ul>
-<li><strong>Los lectores de pantalla aún no funcionan.</strong> Probamos
-la app de Windows en una máquina virtual con Windows UI Automation, que
-es lo que lee Narrador. Ve la ventana y un área vacía, pero no ve
-ninguno de los botones, ni la cuadrícula de la semana ni el campo de
-entrada rápida, y el menú de la bandeja aparece como un bloque sin
-elementos. La biblioteca de escritorio que usamos solo llega a los
-lectores de pantalla de Windows mediante Java Access Bridge, que la
-versión 1.0.3 no incluye. Java Access Bridge no sirve para Narrador, así
-que Narrador seguirá sin funcionar después de la 1.0.4. No hemos probado
-NVDA ni JAWS. La versión 1.0.4 añadirá Java Access Bridge para NVDA y
-JAWS: en una primera prueba de una versión de prueba del paquete de la
-Store (2 de diciembre de 2026), el explorador de accesibilidad de Java
-Access Bridge (jaccesswalker) vio los botones de la ventana y el campo
-de entrada rápida, pero aún no hemos probado NVDA ni JAWS. Si ya tienes
-Java Access Bridge activado en tu cuenta de Windows (por ejemplo con
-jabswitch, para otra app de Java), puede que la versión 1.0.3 ni
-siquiera arranque; la 1.0.4 lo corregirá. Si usas un lector de pantalla,
+<li><strong>NVDA lee las partes principales de la app; Narrador
+no.</strong> La versión 1.0.4 añade Java Access Bridge, la única vía por
+la que la biblioteca de escritorio que usamos llega a los lectores de
+pantalla de Windows. Probamos NVDA 2026.3.2 en Windows 11, en una
+máquina virtual, el 2 y el 3 de diciembre de 2026, con la app en inglés;
+no lo hemos probado en español. En la versión 1.0.4 publicada, NVDA leyó
+por su nombre cada elemento de la ventana principal al recorrerla con
+Tab, incluidos los eventos de la semana con su título y sus horas y el
+campo de añadir rápido; el editor de eventos, con cada campo por su
+nombre; el diálogo para introducir una clave de licencia; y, en Cuentas
+de calendario, los botones para conectar una cuenta de Google o de
+Microsoft, la elección del tipo de cuenta y, con una cuenta de Google
+conectada, la casilla de mostrar u ocultar de cada calendario con su
+nombre y su estado. También lee el próximo evento del icono de la
+bandeja, como en la 1.0.3. En una versión de prueba de la 1.0.4, el 2 de
+diciembre, leyó el menú Más y el diálogo Quickspan Pro. Narrador sigue
+sin leer la app: usa Windows UI Automation, que Java Access Bridge no
+ofrece, y en nuestra prueba de la 1.0.3 Narrador solo vio la ventana y
+un área vacía. Aún no hemos probado la versión publicada con una cuenta
+de Microsoft, de iCloud u otra cuenta CalDAV conectada, ni su menú Más
+ni su diálogo Quickspan Pro. No hemos probado JAWS. Si ya tenías Java
+Access Bridge activado en tu cuenta de Windows (por ejemplo con
+jabswitch, para otra app de Java), la versión 1.0.3 podía no arrancar;
+en nuestras pruebas, la 1.0.4 arrancó con él activado. Si usas Narrador,
 usa por ahora la app de Android.</li>
+<li><strong>Lo que aún notarás con NVDA.</strong> La lista de atajos de
+teclado (F1) solo lee su botón Cerrar. La navegación por objetos de NVDA
+en la ventana principal se detiene después del botón Más, aunque con Tab
+se llega a todo. En Cuentas de calendario, NVDA no llega a la fila de
+una cuenta (su dirección), y Cerrar sesión no dice a qué cuenta
+pertenece (según el código, Quitar tampoco). No se anuncia cuando añades
+un evento desde la barra de añadir rápido. Los tipos de cuenta (iCloud,
+Fastmail y los demás) se leen como casillas y como «solo lectura»,
+aunque se eligen con Espacio, y al elegir uno no se anuncia nada. El
+diálogo Quickspan Pro lee su título pero no su texto al abrirse. También
+encontramos esto en el código: no se lee qué calendario está elegido
+para añadir rápido, en su menú el elegido solo se marca en negrita, y
+NVDA no lee el mensaje de una hora incorrecta junto con el campo de la
+hora. Una vez, justo después de arrancar Windows, NVDA no dijo nada en
+la ventana de Quickspan hasta que se reiniciaron NVDA y la app; no lo
+hemos vuelto a ver.</li>
 <li><strong>Teclado.</strong> La app tiene atajos de teclado: F1 los
 muestra, Ctrl+K pasa a la barra de añadir rápido y Ctrl+Mayús+Espacio
 abre un pequeño panel de añadir rápido sobre cualquier app (cinco usos
-gratis, luego Pro; no está activo si otra app ya usa esa tecla). No
-hemos probado la app solo con el teclado. En nuestra prueba con lector
-de pantalla, la tecla Abajo no resaltó ninguna línea del menú de la
-bandeja.</li>
+gratis, luego Pro; no está activo si otra app ya usa esa tecla). En el
+editor de eventos, Tab ya sale del campo Notas y Mayús+Tab vuelve atrás
+desde él. En el menú de la bandeja, las flechas no hacen nada al
+principio; después de pulsar Tab dos veces, NVDA lee las opciones y las
+flechas funcionan. No hemos probado toda la app solo con el
+teclado.</li>
 <li><strong>Tamaño del texto.</strong> La app lee el control de tamaño
 del texto una vez, al iniciarse: Configuración &gt; Accesibilidad &gt;
 «Tamaño del texto» en Windows 11, Configuración &gt; Accesibilidad &gt;

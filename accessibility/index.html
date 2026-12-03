@@ -530,31 +530,54 @@ names and colours come from those accounts.</li>
 <h2 id="quickspan-for-desktop-windows">Quickspan for desktop
 (Windows)</h2>
 <p>This section says where the Windows app stands so that nobody has to
-guess. It was added on 18 November 2026, updated on 19 November and 2
-December, and describes version 1.0.3.</p>
+guess. It was added on 18 November 2026, updated on 19 November and on 2
+and 3 December, and describes version 1.0.4.</p>
 <ul>
-<li><strong>Screen readers do not work yet.</strong> We tested the
-Windows app in a virtual machine with Windows UI Automation, which is
-what Narrator reads. It sees the window and one empty area, but none of
-the buttons, the week grid or the quick-entry field, and the tray menu
-shows as one block with no items. The desktop toolkit we use only
-reaches Windows screen readers through Java Access Bridge, which version
-1.0.3 does not include. Java Access Bridge does not help Narrator, so
-Narrator will still not work after 1.0.4. We have not tested NVDA or
-JAWS. Version 1.0.4 is to add Java Access Bridge for NVDA and JAWS: in a
-first test of a test build of the Store package (2 December 2026), Java
-Access Bridge’s accessibility walker (jaccesswalker) saw the window’s
-buttons and the quick-entry field, but we have not yet tried NVDA or
-JAWS themselves. If Java Access Bridge is already turned on for your
-Windows account (for example with jabswitch, for another Java app),
-version 1.0.3 may not start at all; 1.0.4 is to fix this. If you use a
-screen reader, please use the Android app for now.</li>
-<li><strong>Keyboard.</strong> The app has keyboard shortcuts: F1 shows
-them, Ctrl+K moves to the quick-add bar, and Ctrl+Shift+Space opens a
-small quick-add panel over any app (five free uses, then Pro; it is off
-when another app already holds that key). We have not tested the app
-with the keyboard alone. In our screen-reader test, the Down key did not
-highlight any line of the tray menu.</li>
+<li><strong>NVDA reads the main parts of the app; Narrator does
+not.</strong> Version 1.0.4 adds Java Access Bridge, the only way the
+desktop toolkit we use reaches Windows screen readers. We tested NVDA
+2026.3.2 on Windows 11 in a virtual machine on 2 and 3 December 2026,
+with the app in English; we have not tested it in Spanish. In version
+1.0.4 as published, NVDA read the main window with Tab, every stop by
+its name, including the events in the week with their titles and times
+and the quick-add field; the event editor, with each field by its name;
+the dialog for entering a licence key; and in Calendar accounts, the
+buttons to connect a Google or Microsoft account, the choice of account
+type and, with a Google account connected, each calendar’s show/hide box
+with its name and state. It also reads the tray icon’s next event, as in
+1.0.3. On a 1.0.4 test build on 2 December it read the More menu and the
+Quickspan Pro dialog. Narrator still does not read the app: it uses
+Windows UI Automation, which Java Access Bridge does not provide, and in
+our 1.0.3 test Narrator saw only the window and one empty area. We have
+not yet tried the published version with a Microsoft, iCloud or other
+CalDAV account connected, or its More menu and Quickspan Pro dialog. We
+have not tested JAWS. If Java Access Bridge was already turned on for
+your Windows account (for example with jabswitch, for another Java app),
+version 1.0.3 could fail to start; in our tests 1.0.4 started with it
+turned on. If you use Narrator, please use the Android app for now.</li>
+<li><strong>What NVDA users will still notice.</strong> The keyboard
+shortcuts list (F1) reads only its Close button. NVDA’s object
+navigation in the main window stops after the More button, although Tab
+reaches everything. In Calendar accounts, NVDA can’t reach an account’s
+row (its address), and Sign out doesn’t say which account it belongs to
+(nor, from the code, does Remove). Adding an event from the quick-add
+bar is not announced. The account types (iCloud, Fastmail and the
+others) are read as check boxes and as “read only”, although Space
+chooses one, without announcing it. The Quickspan Pro dialog reads its
+title but not its text when it opens. We also found these in the code:
+the calendar chosen for quick add is not read, in its menu the chosen
+calendar is shown only in bold, and NVDA doesn’t read the message for a
+wrong time with the time field. Once, right after Windows started, NVDA
+said nothing in Quickspan’s window until NVDA and the app were
+restarted; we have not seen it again.</li>
+<li><strong>Keyboard.</strong> The app has keyboard shortcuts: F1 lists
+them, Ctrl+K goes to the quick-add bar, and Ctrl+Shift+Space opens a
+small quick-add panel over any app (five free uses, then Pro; not active
+if another app already uses that key). In the event editor, Tab now
+moves out of the Notes field, and Shift+Tab moves back from it. In the
+tray menu, the arrow keys do nothing at first; after pressing Tab twice,
+NVDA reads the items and the arrow keys work. We have not tested the
+whole app with the keyboard alone.</li>
 <li><strong>Text size.</strong> The app reads the Text size slider once,
 when it starts: Settings &gt; Accessibility on Windows 11, Settings &gt;
 Ease of Access &gt; Display &gt; “Make text bigger” on Windows 10.
